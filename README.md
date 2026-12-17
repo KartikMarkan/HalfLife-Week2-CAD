@@ -62,6 +62,8 @@ Here are the files of the model:
 
 [Download the STL file for project](Files/FilePart.stl)
 
-Notes: I did not add a BOM, I don't need one. I will update this prject in the future, but it will not update the hours logged(just in my free time). 
+Notes: I did not add a BOM, I don't need one since my first revierr said it is not needed(cuz I dont need funding). I will update this prject in the future, but it will not update the hours logged(just in my free time). 
 
 Anyways, thank you for taking your time for reviewing my project! 
+
+Link to the onshape project: https://cad.onshape.com/documents/a6f19b6f484aa1d1bac1bcf2/w/7e171dd925c2b65506c9bca9/e/2c97e752fccd8918e79f87ad?renderMode=0&uiState=6b232a6e3707f1bbc19b1e59
